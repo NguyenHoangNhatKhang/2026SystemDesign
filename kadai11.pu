@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+
+actor 学生
+
+rectangle "el-Campus" {
+    usecase "ログインする" as UC1
+    usecase "授業の資料を見る" as UC2
+    usecase "課題を出す" as UC3
+    usecase "お知らせを見る" as UC4
+}
+
+rectangle "UNIVERSAL PASSPORT" {
+    usecase "ログインする" as UC5
+    usecase "授業を登録する" as UC6
+    usecase "時間割を見る" as UC7
+    usecase "成績を見る" as UC8
+}
+
+学生 --> UC1
+学生 --> UC2
+学生 --> UC3
+学生 --> UC4
+学生 --> UC5
+学生 --> UC6
+学生 --> UC7
+学生 --> UC8
+
+
+@enduml
